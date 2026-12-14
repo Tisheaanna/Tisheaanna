@@ -32,12 +32,6 @@
 | 📚 | **Learning_*** | Made while learning, with an AI assistant as a tutor. Each README says what the AI helped with and what I did myself. |
 | 🏆 | **Projects** | 100% me: no AI, only the official documentation. Ordered from level 1 to level 3 to validate my skills. |
 
-## ✨ Featured
-
-- 🎮 **[My Learning Platform](https://tisheaanna.github.io/Learning_Webdev/Project1/)**: a pink pixel-art quiz to practice IT and networking
-- 🐾 **[Virtual Pet](https://github.com/Tisheaanna/Projects/tree/main/Python/LVL1/virtual-pet)**: a terminal pet that gets happy or sad depending on how you treat it
-- 🦉 **[The Hungry Owl](https://github.com/Tisheaanna/Projects/tree/main/WebDev/LVL1/hungry-owl)**: my first restaurant website *(in progress)*
-
 
 <div align="center">
 
