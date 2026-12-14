@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1200&color=F778BA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anna+%F0%9F%8C%B8;BTS+SIO+student+%F0%9F%92%BB;Former+graphic+designer+%F0%9F%8E%A8" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=18&pause=1200&color=F778BA&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anna+%F0%9F%8C%B8;IT+student+%F0%9F%92%BB;Former+graphic+designer+%F0%9F%8E%A8" alt="Typing intro" />
 
 ### 🌷 From pixels on paper to pixels on screen 🌷
 
